@@ -1,0 +1,124 @@
+1.
+Title
+Student Registration Form with HTML5 Validation
+
+Objective
+Design and implement a basic student registration form that collects user information and validates inputs using HTML5 features.
+
+Task Description
+Create a student registration form using HTML. The form should include fields for:
+
+Name
+Email
+Age
+Add appropriate HTML5 validation to ensure each field is correctly filled before form submission.
+
+2.
+Title
+Responsive Banking UI with Deposit/Withdrawal Buttons and Balance Display
+
+Objective
+Design a visually appealing and responsive banking user interface using only HTML and CSS, helping you practice modern layout techniques and styling without adding interactivity.
+
+Task Description
+Create a banking interface that includes:
+
+A balance display section (for example, a card or a highlighted box).
+
+A Deposit button.
+
+A Withdraw button.
+
+The UI should:
+
+Be centered on the page.
+
+Use proper spacing and alignment to look clean and professional.
+
+Be responsive, adjusting gracefully on different screen sizes (desktop, tablet, mobile).
+
+3.
+Title
+Admin Dashboard with CSS Grid Layout and Theme Switching
+
+Objective
+Design and build a professional, responsive admin dashboard interface using HTML, CSS Grid layout, and a theme switching feature (light and dark modes). This task focuses on advanced layout skills and the application of design adaptability through theming.
+
+Task Description
+Create a web-based admin dashboard page that includes the following sections:
+
+Header: Contains the dashboard title and a theme switch (light/dark).
+
+Sidebar: Includes navigation links such as Home, Users, and Settings.
+
+Main Content Area: Placeholder for data visualization, reports, or welcome messages.
+
+Footer: Displays footer text or copyright.
+
+The page should:
+
+Use CSS Grid to arrange and align these sections into a clean, professional layout.
+
+Implement theme switching functionality so that the entire dashboard can switch between light mode and dark mode.
+
+The switch should update background colors, text colors, and other style elements clearly, without requiring page reload.
+
+4.
+Title
+Live Character Counter for Textarea
+
+Objective
+Create a simple feature that displays a live character count as the user types in a textarea. This helps you practice real-time event handling and dynamic content updates to improve user interaction.
+
+Task Description
+Build a web page that includes a textarea where the user can type text. Below or beside the textarea, display a character counter that updates immediately as the user types or deletes content. The counter should show the current number of characters entered, providing clear and instant feedback.
+
+5.
+Title
+Dynamic Product Filter with Dropdown using JavaScript DOM Manipulation
+
+Objective
+Build a web-based product list that can dynamically filter and display items based on the user's selection from a dropdown menu. This task helps you understand how to use JavaScript to manipulate the DOM, handle events, and update visible elements in real time.
+
+Task Description
+Create a web page that displays a list of products (for example, shoes, shirts, or gadgets). Above the product list, include a dropdown menu with filter options such as "All", "Category 1", "Category 2", etc. When the user selects an option from the dropdown, the product list should update immediately to show only the items that match the selected category. If "All" is selected, all products should be displayed. The filtering and display changes must happen dynamically using JavaScript without reloading the page.
+
+6.
+Title
+Interactive SVG Drawing Tool with Mouse Event Handlers
+
+Objective
+Design and build a web-based drawing tool using SVG where users can draw shapes interactively using their mouse. This task deepens your understanding of JavaScript DOM manipulation, SVG element creation, and advanced event handling.
+
+Task Description
+Create a web page that includes an SVG area acting as a drawing canvas. When the user clicks and drags inside this area, a shape (for example, a line or rectangle) should be dynamically drawn following the mouse movement. The tool should respond to mouse events such as mousedown, mousemove, and mouseup to create and update the shapes in real time. Users should be able to draw multiple shapes by repeating the click-and-drag action. All drawing interactions must be implemented using JavaScript without reloading the page.
+
+7.
+Title
+ProductCard Component Using Props
+
+Objective
+Build a reusable React component that displays product details using props. This task helps you understand how to pass and render dynamic data in React components.
+
+Task Description
+Create a React component named ProductCard that accepts props for product name, price, and stock status. The component should display all three details clearly, for example in a card layout or a simple styled box. You should demonstrate how different product data can be passed into the component and rendered dynamically without changing the component code.
+
+8.
+Title
+Library Management UI with Search, Add, and Remove Book Functionality
+
+Objective
+Build an interactive library management interface using React that allows users to view a list of books and perform actions like searching, adding, and removing books. This task strengthens your understanding of state management, event handling, and dynamic rendering in React.
+
+Task Description
+Create a React-based UI that displays a list of books (each with a title and author). Add a search input box to filter books by title or author as the user types. Provide an input form to add new books to the list, and include a remove button next to each book to delete it from the list. All actions (searching, adding, removing) should work dynamically without reloading the page, demonstrating React's ability to update the UI based on state changes.
+
+9.
+Title
+Person Class Hierarchy with Student and Teacher Subclasses
+
+Objective
+Understand and apply the concept of inheritance in JavaScript (ES6 classes) by creating a base class and extending it into specialized subclasses. This helps build strong foundational skills in object-oriented programming within a modern JavaScript context.
+
+Task Description
+Create a base Person class that has properties like name and age, and a method to display basic information. Then, create two subclasses: Student and Teacher, each extending Person. The Student class should include an additional property like grade or course, and the Teacher class should include a property like subject or department. Each subclass should override or extend methods as needed to display complete details. Finally, create instances of both subclasses and demonstrate calling their methods to show how inheritance and method overriding work.
